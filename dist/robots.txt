@@ -1,3 +1,5 @@
 User-agent: *
 Allow: /
 Sitemap: https://parking.itfinancelab.com/sitemap.xml
+
+#DaumWebMasterTool:a0b7fe14893d0146157ef2a72f3295f64aa72bf347f14c3fcc8669080247742f:1kNYC9tT1d+z9+cZN4i42A==

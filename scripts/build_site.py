@@ -1291,6 +1291,8 @@ def write_support_files(urls, dates):
                  + entries + "</urlset>")
     with open(os.path.join(DIST, "robots.txt"), "w", encoding="utf-8", newline="\n") as fp:
         fp.write("User-agent: *\nAllow: /\nSitemap: %s/sitemap.xml\n" % SITE_URL)
+        # 2026-12-08 다음 웹마스터도구 인증 줄 (빌드 때마다 다시 씀)
+        fp.write("\n#DaumWebMasterTool:a0b7fe14893d0146157ef2a72f3295f64aa72bf347f14c3fcc8669080247742f:1kNYC9tT1d+z9+cZN4i42A==\n")
     with open(os.path.join(DIST, "_headers"), "w", encoding="utf-8", newline="\n") as fp:
         fp.write("/*\n  Strict-Transport-Security: max-age=31536000\n"  # 2026-11-24 HSTS
                  "/assets/*\n  Cache-Control: public, max-age=604800\n"
